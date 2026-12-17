@@ -152,3 +152,5 @@ python -m pip install playwright==1.62.0
 python -m playwright install chromium
 python extensions/evaluation/browser_smoke.py
 ```
+
+![Actual interactive sentiment evaluation interface with computed confusion matrix](extensions/evaluation/screenshot.png)
